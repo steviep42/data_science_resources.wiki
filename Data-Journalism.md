@@ -11,3 +11,7 @@ Columbia offers an on-premise [M.S. in Data Journalism](https://journalism.colum
 > An intensive, post-bac certification program from Columbia’s Graduate School of Journalism and Department of Computer Science designed to equip journalists and storytellers of all kinds with the computational skills needed to turn data into narrative, break out of Excel, perform in-depth investigations, harness APIs, explain complex subjects,write data-driven stories, process document dumps, and find insights. Topics covered by this intensive course include the following. 
 
 <img src="https://github.com/steviep42/data_science_resources/blob/master/images/lede.png" alt="drawing" align="center">
+
+## Alternatives to Courses
+
+Obviously, one does not need to sign up for a course of study like the Lede program just to learn the topics presented - although there is some benefit to getting it all in one spot. The content discussed in the Lede program could be acquired using Coursera or Edx (see those sections in this Wiki) or various books. 
