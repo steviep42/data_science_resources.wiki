@@ -4,3 +4,4 @@ This is an emerging domain of journalism and data-driven investigation that seek
 is not yet complete). While this is mostly a non-technical resource it does provide a way of thinking about 
 data-driven projects that can be useful no matter what technology you choose to implement. 
 
+Columbia offers an on-premise [https://journalism.columbia.edu/data](M.S. in Data Journalism)and it also has a Summer experience called 
