@@ -10,4 +10,4 @@ Columbia offers an on-premise [M.S. in Data Journalism](https://journalism.colum
 
 > An intensive, post-bac certification program from Columbia’s Graduate School of Journalism and Department of Computer Science designed to equip journalists and storytellers of all kinds with the computational skills needed to turn data into narrative, break out of Excel, perform in-depth investigations, harness APIs, explain complex subjects,write data-driven stories, process document dumps, and find insights
 
-<img src="https://github.com/steviep42/data_science_resources/blob/master/images/leden.png" alt="drawing" align="center" width="250"/>
+<img src="https://github.com/steviep42/data_science_resources/blob/master/images/lede.png" alt="drawing" align="center" width="250"/>
