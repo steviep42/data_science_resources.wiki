@@ -25,15 +25,15 @@ EDX is an online learning platform founded by Harvard and MIT which provides low
 
 Coursera can thought of as a competitor to EDX although many students will sign up for courses from both companies depending on their needs. Coursera was started out of Stanford and has material comparable in quality to EDX so one loses nothing by using one or the other (at least in my opinion). Some courses relevant to Date Science from Coursera include the following series designed and taught by the [Johns Hopkins Data Science Lab](https://jhudatascience.org/courses.html)
 
-Data Scientist’s Toolbox
-R programming
-Getting and Cleaning Data
-Exploratory Data Analysis
-Reproducible Research
-Statistical Inference
-Regression models
-Practical Machine Learning
-Developing Data Products
+* Data Scientist’s Toolbox
+* R programming
+* Getting and Cleaning Data
+* Exploratory Data Analysis
+* Reproducible Research
+* Statistical Inference
+* Regression models
+* Practical Machine Learning
+* Developing Data Products
 
 
 
