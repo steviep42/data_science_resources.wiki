@@ -4,6 +4,8 @@ This is an emerging domain of journalism and data-driven investigation that seek
 is not yet complete). While this is mostly a non-technical resource it does provide a way of thinking about 
 data-driven projects that can be useful no matter what technology you choose to implement. 
 
+## Summer Intensives
+
 Columbia offers an on-premise [M.S. in Data Journalism](https://journalism.columbia.edu/data). Columbia also has a Summer experience called [The Lede Program](http://ledeprogram.com/) which:
 
 > An intensive, post-bac certification program from Columbia’s Graduate School of Journalism and Department of Computer Science designed to equip journalists and storytellers of all kinds with the computational skills needed to turn data into narrative, break out of Excel, perform in-depth investigations, harness APIs, explain complex subjects,write data-driven stories, process document dumps, and find insights
