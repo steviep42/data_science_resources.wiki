@@ -1,3 +1,3 @@
 ## Classes
 
-There are many courses for learning Data Science which are part of various programs some of which require application and acceptance although there are many low or no cost alternatives. Opinions vary as to the quality of various programs but one need not spend a lot of money to get knowledge on specific areas such as programming and visualization. One source I like is the Open (http://datasciencemasters.org/)[Source Data Science Masters] website 
+There are many courses for learning Data Science which are part of various programs some of which require application and acceptance although there are many low or no cost alternatives. Opinions vary as to the quality of various programs but one need not spend a lot of money to get knowledge on specific areas such as programming and visualization. One source I like is the [Open Source Data Science Masters](http://datasciencemasters.org/) website 
