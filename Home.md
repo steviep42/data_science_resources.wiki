@@ -2,8 +2,8 @@ Welcome to the Data Science Resources Wiki which seeks to provide general inform
 
 ## Where To Begin
 
-I'm asked on a near weekly basis for beginning resources for Data Science and Data wrangling. I'm still working on a larger list although a solid  beginning point is the free, online Data Journalism Handbook available at https://datajournalism.com/read/handbook/one  (There is a second edition in preparation although it
-is not yet complete). While this is mostly a non-technical resource it does provide a way of thinking about data-driven projects that can be useful no matter what technology you choose to implement. 
+I'm asked on a near weekly basis for beginning resources for Data Science and Data wrangling. I'm still working on a larger list although a solid beginning point is the free, online Data Journalism Handbook available at https://datajournalism.com/read/handbook/one  (There is a second edition in preparation although it
+is not yet complete). While this is mostly a non-technical resource it does provide a way of thinking about data-driven projects that can be useful no matter what technology you choose to implement. What I like about this book is that it makes few assumptions about one's background while discussing the challenges associated with presenting data in a domain neutral way. Obviously, the more programming, statistical, or visualization skills one has, the better but even then it can be confusing to organize one's thoughts into a disciplined work flow that yields and interesting result. 
 
 ## Report Writing
 
