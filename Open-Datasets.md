@@ -3,7 +3,7 @@ Here are some tried and true sources of public datasets that might be useful to 
 | Source  | Second Description|
 | ------------- | ------------- |
 |[Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) | A topic-centric list of HQ open datasets  |
-| Content Cell  | Content Cell  |
+| [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml/index.php )  | One of the oldest data resources in the Net  |
 
 
 Awesome Public Datasets - Grouped by Industry / Domain Awesome Public Datasets
