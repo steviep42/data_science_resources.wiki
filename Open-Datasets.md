@@ -9,13 +9,12 @@ Here are some tried and true sources of public datasets that might be useful to 
 | [MNIST](http://yann.lecun.com/exdb/mnist/)  | Database of handwritten digits|
 | [ImageNET](http://image-net.org/)  | Image Database|
 | [Deep LearningNet](http://deeplearning.net/datasets/)  |Data for benchmarking deep learning algorithms: |
+| [Deep LearningNet](http://deeplearning.net/datasets/)  |Data for benchmarking deep learning algorithms: |
+| [Zillow Real Estate Research](https://www.quandl.com/data/ZILLOW-Zillow-Real-Estate-Research) | Home prices and rents|
+| [Movie Lens](https://www.quandl.com/data/ZILLOW-Zillow-Real-Estate-Research) | Rating Data sets from the MovieLens web site|
 
 
 
 
-
-
-Deep Learning Net http://deeplearning.net/datasets/  datasets can be used for benchmarking deep learning algorithms:
-Zillow Real Estate Research https://www.quandl.com/data/ZILLOW-Zillow-Real-Estate-Research Home prices and rents by size, type, and tier, sliced by zip code, neighborhood, city, metro area
 Movie Lens - Rating Data sets from the MovieLens web site.
 Five Thirty Eight - https://github.com/fivethirtyeight/data Data and code behind the articles and graphics at FiveThirtyEight https://data.fivethirtyeight.com/
