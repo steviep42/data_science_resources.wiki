@@ -4,10 +4,9 @@ Here are some tried and true sources of public datasets that might be useful to 
 | ------------- | ------------- |
 |[Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) | A topic-centric list of HQ open datasets  |
 | [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml/index.php )  | One of the oldest data resources in the Net  |
+| [Kaggle](https://www.kaggle.com/ )  | Datasets and Open source Jupyter Notebooks  |
 
 
-Awesome Public Datasets - Grouped by Industry / Domain Awesome Public Datasets
-UCI Machine Learning Repository http://archive.ics.uci.edu/ml/index.php 
 Kaggle https://www.kaggle.com/
 r/Reddit for open datasets and discussions https://www.reddit.com/r/datasets/top/?sort=top&t=all
 MNIST - http://yann.lecun.com/exdb/mnist/ database of handwritten digits
