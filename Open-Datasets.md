@@ -2,7 +2,7 @@ Here are some tried and true sources of public datasets that might be useful to 
 
 | Source  | Second Description|
 | ------------- | ------------- |
-| [https://github.com/awesomedata/awesome-public-datasets](Awesome Public Datasets)  | Content Cell  |
+| (https://github.com/awesomedata/awesome-public-datasets)[Awesome Public Datasets] | Content Cell  |
 | Content Cell  | Content Cell  |
 
 
