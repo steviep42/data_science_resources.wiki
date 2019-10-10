@@ -1,5 +1,9 @@
 Here are some tried and true sources of public datasets that might be useful to teachers, students, and autodidacts interested in analyzing "real" data in a ML/Data Science, image detection, recommendation systems, context or just to illustrate some basic statistics concepts. There are many more but these seem to be solid "go to destinations" for such material. 
 
+| Source  | Second Description|
+| ------------- | ------------- |
+| [https://github.com/awesomedata/awesome-public-datasets](Awesome Public Datasets)  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 Awesome Public Datasets - Grouped by Industry / Domain Awesome Public Datasets
