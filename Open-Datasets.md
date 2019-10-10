@@ -1,0 +1,15 @@
+Here are some tried and true sources of public datasets that might be useful to teachers, students, and autodidacts interested in analyzing
+"real" data in a ML/Data Science, image detection, recommendation systems, context or just to illustrate some basic statistics concepts. There 
+are many more but these seem to be solid "go to destinations" for such material. 
+
+
+Awesome Public Datasets - Grouped by Industry / Domain Awesome Public Datasets
+UCI Machine Learning Repository http://archive.ics.uci.edu/ml/index.php 
+Kaggle https://www.kaggle.com/
+r/Reddit for open datasets and discussions https://www.reddit.com/r/datasets/top/?sort=top&t=all
+MNIST - http://yann.lecun.com/exdb/mnist/ database of handwritten digits
+ImageNET - http://image-net.org/ Image database
+Deep Learning Net http://deeplearning.net/datasets/  datasets can be used for benchmarking deep learning algorithms:
+Zillow Real Estate Research https://www.quandl.com/data/ZILLOW-Zillow-Real-Estate-Research Home prices and rents by size, type, and tier, sliced by zip code, neighborhood, city, metro area
+Movie Lens - Rating Data sets from the MovieLens web site.
+Five Thirty Eight - https://github.com/fivethirtyeight/data Data and code behind the articles and graphics at FiveThirtyEight https://data.fivethirtyeight.com/
