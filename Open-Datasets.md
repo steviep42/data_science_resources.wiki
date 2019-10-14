@@ -13,6 +13,8 @@ Here are some tried and true sources of public datasets that might be useful to 
 | [Movie Lens](https://www.quandl.com/data/ZILLOW-Zillow-Real-Estate-Research) | Rating Data sets from the MovieLens web site|
 | [Five Thirty Eight](https://github.com/fivethirtyeight/data) | Data and code behind the articles and graphics at [FiveThirtyEight](https://data.fivethirtyeight.com/)|
 | [US Census](https://www.census.gov/data.html) | United States Census Data|
+| [FBI Crime Data](https://ucr.fbi.gov/crime-in-the-u.s/2016/crime-in-the-u.s.-2016/topic-pages/tables/table-1) | FBI Crime Data|
+
 
 
 
