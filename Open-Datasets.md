@@ -12,7 +12,7 @@ Here are some tried and true sources of public datasets that might be useful to 
 | [Zillow Real Estate Research](https://www.quandl.com/data/ZILLOW-Zillow-Real-Estate-Research) | Home prices and rents|
 | [Movie Lens](https://www.quandl.com/data/ZILLOW-Zillow-Real-Estate-Research) | Rating Data sets from the MovieLens web site|
 | [Five Thirty Eight](https://github.com/fivethirtyeight/data) | Data and code behind the articles and graphics at [FiveThirtyEight](https://data.fivethirtyeight.com/)|
-| [US Cenus](https://www.census.gov/data.html) | United States Census Data|
+| [US Census](https://www.census.gov/data.html) | United States Census Data|
 
 
 
