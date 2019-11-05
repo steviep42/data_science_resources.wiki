@@ -1,1 +1,1 @@
-placeholder
+Here is a link to a resource for accomplishing Webscraping using R and R packages. https://steviep42.github.io/webscraping/book/ 
