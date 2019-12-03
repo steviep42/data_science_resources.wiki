@@ -1,4 +1,10 @@
-Data Science exists at the intersection of 
+Data Science exists at the intersection of a number of domains including mathematics, statistics, computer science, and business intelligence with the latter being something of a recent yet important addition. After all, what good is insight if it is not in some way actionable ? There are also emerging job titles such as "Data Engineer" which are more concerned with the optimal staging, management, and organization of large data sources more so than the actual analysis and interpretation. This type of job description exists in recognition of just how obnoxious data sizes have become which is a problem guaranteed to continue. Independently of this, Data Scientists will need "room to stretch out" as part of their work with the ability to conduct exploratory analyses and visualizations that lead to the formation of hypotheses that in turn might involve the creation of predictive models. This loop can repeat many times. There are a number of tools that are frequently used as part of this process
+
+## Common Technologies
+
+Programming Languages: R (including the tyidyverse), Python (scikit, matplotlib), C, 
+Machine Learning: R - caret, broom, modelr, Python (
+Dashboards: Shiny, Tableau, 
 
 
 
