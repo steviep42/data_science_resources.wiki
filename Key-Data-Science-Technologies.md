@@ -1,6 +1,6 @@
-## Context
+## Job Titles
 
-Data Science exists at the intersection of a number of domains including mathematics, statistics, computer science, and business intelligence with the latter being something of a recent yet important addition. After all, what good is insight if it is not in some way actionable ? There are also emerging job titles such as "Data Engineer" which are more concerned with the optimal staging, management, and organization of large data sources more so than the actual analysis and interpretation. This type of job description exists in recognition of just how obnoxious data sizes have become which is a problem guaranteed to continue. 
+Data Science exists at the intersection of a number of domains including mathematics, statistics, computer science, and business intelligence with the latter being something of a recent yet important addition. After all, what good is insight if it is not in some way actionable ? In addition to *"Data Sscientist"* there are also emerging job titles such as "Data Engineer" which are more concerned with the optimal staging, management, and organization of large data sources more so than the actual analysis and interpretation. This type of job description exists in recognition of just how obnoxious data sizes have become which is a problem guaranteed to continue. 
 
 ## Skill Sets
 
