@@ -32,7 +32,7 @@ Independently of this, **Data Scientists will need "room to stretch out"** as pa
 
 There are a number of ways to support the above described technologies including on-premise hardware in conjunction with cloud technologies on offer from the "Big Three" (Amazon, Google, and Microsoft). These frameworks should be agile and flexible for use in the class room, seminars, as well as full on actual research so that one need not use one tool for learning / teaching and another for daily work. There is already a wealth of information of learn so identifying some key resources and tools is essential. 
 
-## Storage
+## Data Sharing and Access
 
 Data is only getting larger and the arrival thereof more frequent thus adequate computation space is essential for successful analytics delivery. Storage subsystems should be selected to improve the likelihood of larger institutional and stakeholder participation as opposed to "shoe-horning" users into a narrow method of access and use patterns to appease generic IT interests. **Security is important but any discussion thereof must be balanced with concerns for usability**. The need for ongoing discussions relative to security should not be used to delay action or research given that Data Science involves a large number of "use cases". 
 
