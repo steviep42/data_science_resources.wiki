@@ -30,9 +30,9 @@ Independently of this, **Data Scientists will need "room to stretch out"** as pa
 
 There are a number of ways to support the above described technologies including on-premise hardware in conjunction with cloud technologies on offer from the "Big Three" (Amazon, Google, and Microsoft). These frameworks should be agile and flexible for use in the class room, seminars, as well as full on actual research so that one need not use one tool for learning / teaching and another for daily work. There is already a wealth of information of learn so identifying some key resources and tools is essential. 
 
-## Integration And Communication With Other DS Initatives
+## Storage
 
-Any larger DS center should respect the existence and future need for School or Department based DS organizations. To this end, technology and infrastructure should be selected and implemented to simplify access and ensure inter-operability. Put another way, barriers to participation should be low both financially and logistically. Access and data sharing should be democratic and easy without the need for School or Department based DS interests to compromise existing methods just to collaborate at a larger level. 
+Data is only getting larger and the arrival thereof more frequent thus adequate computation space is essential for successful analytics delivery. 
 
 ## Organization
 
