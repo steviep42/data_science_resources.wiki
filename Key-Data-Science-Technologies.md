@@ -32,6 +32,8 @@ There are a number of ways to support the above described technologies including
 
 ## Integration And Communication With Other DS Initatives
 
+Any larger DS center should respect the existence and future need for School or Department based DS organizations. To this end, technology and infrastructure should be selected and implemented to simplify access and ensure inter-operability. Put another way, barriers to participation should be low both financially and logistically. Access and data sharing should be democratic and easy without the need for School or Department based DS interests to compromise existing methods just to collaborate at a larger level. 
+
 ## Organization
 
 It is likely that some type of integrated setup is appropriate for supporting the Data Science initiative. Integration implies a combination of cloud and on premise hardware with intention to have a shared namespace such that when computation needs cloud resources the end user doesn't need to rename or edit existing code. However, this represents an ideal and will take time (and technology) before this becomes a reality. 
