@@ -30,11 +30,17 @@ Independently of this, **Data Scientists will need "room to stretch out"** as pa
 
 There are a number of ways to support the above described technologies including on-premise hardware in conjunction with cloud technologies on offer from the "Big Three" (Amazon, Google, and Microsoft). These frameworks should be agile and flexible for use in the class room, seminars, as well as full on actual research so that one need not use one tool for learning / teaching and another for daily work. There is already a wealth of information of learn so identifying some key resources and tools is essential. 
 
-## Integrated structure
+## Integration And Communication With Other DS Initatives
+
+## Organization
 
 It is likely that some type of integrated setup is appropriate for supporting the Data Science initiative. Integration implies a combination of cloud and on premise hardware with intention to have a shared namespace such that when computation needs cloud resources the end user doesn't need to rename or edit existing code. However, this represents an ideal and will take time (and technology) before this becomes a reality. 
 
 The positions necessary to support a data science center involve Data Engineers as well as Data Scientists with the former providing more innovative infrastructure support and the latter being more analytically driven although this relationship should be fluid. No one should be locked into specific roles although clearly each will leverage specific competencies. Combining machine learning expertise with data engineering resources represents a reasonable way to initiate services. 
+
+### Communication With Other DS Cetners
+
+Interoperability with existing and future Data Science initiatives is essential. To this end, technology and infrastructure should be implemented that provides low barriers to participation both financially and logistically. Access to technology should be straightforward and easy and interoperability should not then require Schools to compromise their existing ways of working simply to participate in a larger context. 
 
 ## Opensource
 
