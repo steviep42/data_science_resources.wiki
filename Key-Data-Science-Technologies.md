@@ -6,14 +6,15 @@ Data Science exists at the intersection of a number of domains including mathema
 
 Independently of this, Data Scientists will need "room to stretch out" as part of their work with the ability to conduct exploratory analyses and visualizations that lead to the formation of hypotheses that in turn might involve the creation of predictive models. This loop can repeat many times. There are a number of tools and associated skills that are frequently used as part of this process. It is not obligatory for one person to possess competencies in all of the following areas. In any case, the Data Science environment must enable use of the following technologies and skill sets.  
 
-Languages: R, Python, SAS, Java, C++, Javascript (for Web presentations)
+* Languages: R, Python, SAS, Java, C++, Javascript (for Web presentations)
 
-Math / Stats: Linear Algebra, Regression, Generalized Linear Models, Time Series, GIS
+* Math / Stats: Linear Algebra, Regression, Generalized Linear Models, Time Series, GIS
 
-Machine Learning
+* Machine Learning
     Supervised: Regression, Classification
     Unsupervised Reinforcement Learning, Deep Learning
 
+* Dashboards: Shiny, Tableau, Bokeh
 
 ## Common Supporting Technologies
 
