@@ -17,18 +17,18 @@ Machine Learning:
 
 ## Common Technologies
 
-Programming Languages: R (including the tyidyverse), Python (scikit, matplotlib), C, 
-Machine Learning: Supervised / Unsupervised
+Programming Languages: R (including the tyidyverse), Python (scikit, matplotlib),  
+Machine Learning: Supervised / Unsupervised 
 Databases: SQL relational), NoSQL (mongo), SQlite, JSON, XML
-
-R - caret, broom, modelr, Python (
-Dashboards: Shiny, Tableau, 
-
-LDA for Topic Analysis and Discovery 
+Software Development: Git, Github, Kaggle, Markdown, Jupyter Notebooks 
 
 ## Supporting Infrastructure
 
 There are a number of ways to support the above described technologies including on-premise hardware in conjunction with cloud technologies on offer from the "Big Three" (Amazon, Google, and Microsoft). These frameworks should be agile and flexible for use in the class room, seminars, as well as full on actual research so that one need not use one tool for learning / teaching and another for daily work. There is already a wealth of information of learn so identifying some key resources and tools is essential. 
+
+## Educational Resources
+
+Data Camp provides free access on a semester basis for selected courses. They also provide a more general form of training. Emory also has free access to Linkedin training. Google has QwikLabs and Kaggle for teaching machine learning labs. 
 
 ## "KaaS" and "Citizen Data Science"
 
