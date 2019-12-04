@@ -1,28 +1,30 @@
 ## Job Titles
 
-Data Science exists at the intersection of a number of domains including mathematics, statistics, computer science, and business intelligence with the latter being something of a recent yet important addition. After all, what good is insight if it is not in some way actionable ? In addition to *"Data Sscientist"* there are also emerging job titles such as "Data Engineer" which are more concerned with the optimal staging, management, and organization of large data sources more so than the actual analysis and interpretation. This type of job description exists in recognition of just how obnoxious data sizes have become which is a problem guaranteed to continue. 
+Data Science exists at the intersection of a number of domains including mathematics, statistics, computer science, and business intelligence with the latter being something of a recent yet important addition. After all, what good is insight if it is not in some way actionable ? In addition to **"Data Scientist"** there are also emerging job titles such as **"Data Engineer"** which are more concerned with the optimal staging, management, and organization of large data sources more so than the actual analysis and interpretation. This type of job description exists in recognition of just how obnoxious data sizes have become which is a problem guaranteed to continue. 
 
 ## Skill Sets
 
-Independently of this, Data Scientists will need "room to stretch out" as part of their work with the ability to conduct exploratory analyses and visualizations that lead to the formation of hypotheses that in turn might involve the creation of predictive models. This loop can repeat many times. There are a number of tools and associated skills that are frequently used as part of this process. It is not obligatory for one person to possess competencies in all of the following areas. In any case, the Data Science environment must enable use of the following technologies and skill sets.  
+Independently of this, **Data Scientists will need "room to stretch out"** as part of their work with the ability to conduct exploratory analyses and visualizations that lead to the formation of hypotheses that in turn might involve the creation of predictive models. This loop can repeat many times. There are a number of tools and associated skills that are frequently used as part of this process. It is not obligatory for one person to possess competencies in all of the following areas. In any case, the Data Science environment must enable use of the following technologies and skill sets.  
 
-* Operating Systems: Linux, OSX, Windows (in that order) 
+* **Operating Systems:** Linux, OSX, Windows (in that order) 
 
-* Languages: R, Python, SAS, Java, C++, Javascript (for Web presentations)
+* **Languages:** R, Python, SAS, Java, C++, Javascript (for Web presentations)
 
-* ML - Supervised / Unsupervised
+* **ML** - Supervised / Unsupervised
 
-* Math / Stats: Linear Algebra, Regression, Generalized Linear Models, Time Series, GIS
+* **Math / Stats**: Linear Algebra, Regression, Generalized Linear Models, Time Series, GIS
 
-* Machine Learning
+* **Machine Learning:**
     Supervised: Regression, Classification
     Unsupervised Reinforcement Learning, Deep Learning
 
-* Databases: SQL relational), NoSQL (mongo), SQlite, JSON, XML
+* **Databases:** SQL relational), NoSQL (mongo), SQlite, JSON, XML
 
-* Software Development: Git, Github, Kaggle, Markdown, Jupyter Notebooks 
+* **Software Development:** Git, Github, Kaggle, Markdown, Jupyter Notebooks 
 
-* Dashboards: Shiny, Tableau, Bokeh, Dash
+* **Dashboards:** Shiny, Tableau, Bokeh, Dash
+
+* **Web**: Javascript, HTML5
 
 ## Supporting Infrastructure
 
