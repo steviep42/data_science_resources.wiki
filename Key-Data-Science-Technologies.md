@@ -34,7 +34,7 @@ There are a number of ways to support the above described technologies including
 
 ## Storage
 
-Data is only getting larger and the arrival thereof more frequent thus adequate computation space is essential for successful analytics delivery. 
+Data is only getting larger and the arrival thereof more frequent thus adequate computation space is essential for successful analytics delivery. Storage subsystems should be selected to improve the likelihood of larger institutional and stakeholder participation as opposed to "shoe-horning" users into a narrow method of access and use patterns to appease generic IT interests. Security is important but any discussion thereof must be balanced with concerns for usability. 
 
 ## Organization
 
