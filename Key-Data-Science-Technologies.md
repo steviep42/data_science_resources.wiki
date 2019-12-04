@@ -34,6 +34,10 @@ It is likely that some type of integrated setup is appropriate for supporting th
 
 The positions necessary to support a data science center involve Data Engineers as well as Data Scientists with the former providing more innovative infrastructure support and the latter being more analytically driven although this relationship should be fluid. No one should be locked into specific roles although clearly each will leverage specific competencies. Combining machine learning expertise with data engineering resources represents a reasonable way to initiate services. 
 
+## Opensource
+
+Open source technology is essential to the success of any Data Science initiative. This means that using a significant number of tools will be more common than employing licensed tools although preparation should be made to leverage campus SAS, MATLAB, and Tableau licenses where appropriate. Data Science is a fluid domain which requires the ability for analysts to install a number of tools and evaluate emerging technologies. Therefore desktop and laptop policies need to be liberal enough to allow for this. 
+
 ## Educational Resources
 
 Data Camp provides free access on a semester basis for selected courses. They also provide a more general form of training. Emory also has free access to Linkedin training. Google has QwikLabs and Kaggle for teaching machine learning labs. 
