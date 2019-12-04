@@ -18,10 +18,13 @@ Machine Learning:
 ## Common Technologies
 
 Programming Languages: R (including the tyidyverse), Python (scikit, matplotlib), C, 
-Machine Learning: R - caret, broom, modelr, Python (
+Machine Learning: Supervised / Unsupervised
+Databases: SQL relational), NoSQL (mongo), SQlite, JSON, XML
+
+R - caret, broom, modelr, Python (
 Dashboards: Shiny, Tableau, 
 
-
+LDA for Topic Analysis and Discovery 
 
 ## Supporting Infrastructure
 
