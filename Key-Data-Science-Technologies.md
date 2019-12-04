@@ -12,10 +12,10 @@ Math / Stats: Linear Algebra, Regression, Generalized Linear Models, Time Series
 
 Machine Learning
     Supervised: Regression, Classification
-    Unsupervised, Reinforcement Learning, Deep Learning
+    Unsupervised Reinforcement Learning, Deep Learning
 
 
-## Common Technologies
+## Common Supporting Technologies
 
 Programming Languages: R (including the tyidyverse), Python (scikit, matplotlib),  
 Machine Learning: Supervised / Unsupervised 
@@ -25,6 +25,12 @@ Software Development: Git, Github, Kaggle, Markdown, Jupyter Notebooks
 ## Supporting Infrastructure
 
 There are a number of ways to support the above described technologies including on-premise hardware in conjunction with cloud technologies on offer from the "Big Three" (Amazon, Google, and Microsoft). These frameworks should be agile and flexible for use in the class room, seminars, as well as full on actual research so that one need not use one tool for learning / teaching and another for daily work. There is already a wealth of information of learn so identifying some key resources and tools is essential. 
+
+## Integrated structure
+
+It is likely that some type of integrated setup is appropriate for supporting the Data Science initiative. Integration implies a combination of cloud and on premise hardware with intention to have a shared namespace such that when computation needs cloud resources the end user doesn't need to rename or edit existing code. However, this represents an ideal and will take time (and technology) before this becomes a reality. 
+
+The positions necessary to support a data science center involve Data Engineers as well as Data Scientists with the former providing more innovative infrastructure support and the latter being more analytically driven although this relationship should be fluid. No one should be locked into specific roles although clearly each will leverage specific competencies. Combining machine learning expertise with data engineering resources represents a reasonable way to initiate services. 
 
 ## Educational Resources
 
