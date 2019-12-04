@@ -14,7 +14,7 @@ Independently of this, Data Scientists will need "room to stretch out" as part o
     Supervised: Regression, Classification
     Unsupervised Reinforcement Learning, Deep Learning
 
-* Dashboards: Shiny, Tableau, Bokeh
+* Dashboards: Shiny, Tableau, Bokeh, Dash
 
 ## Common Supporting Technologies
 
